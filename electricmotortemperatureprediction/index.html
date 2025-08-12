@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Electric Motor Temperature Prediction</title>
+</head>
+<body>
+    <h1>Predict Rotor Temperature</h1>
+    <form action="/predict" method="post">
+        <!-- Replace these inputs with the real feature names -->
+        <input type="text" name="feature1" placeholder="Feature 1"><br><br>
+        <input type="text" name="feature2" placeholder="Feature 2"><br><br>
+        <input type="text" name="feature3" placeholder="Feature 3"><br><br>
+        <input type="text" name="feature4" placeholder="Feature 4"><br><br>
+        <input type="submit" value="Predict">
+    </form>
+    <h2>{{ prediction_text }}</h2>
+</body>
+</html>
